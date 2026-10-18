@@ -77,7 +77,7 @@ HTML editors:
 ``` html
 <html>
   <!-- rendered by mulle-scion on
-        2026-10-02T09:08:13Z -->
+        2026-10-19T08:47:38Z -->
   <body>
     <for item in [NSTimeZone knownTimeZoneNames]>
       <if item#.isFirst>
@@ -155,7 +155,7 @@ Install the requirements:
 | Requirements                                 | Description
 |----------------------------------------------|-----------------------
 | [MulleWebFoundation](https://github.com/MulleWeb/MulleWebFoundation)             | 🛸 MulleWebFoundation does something
-| [mulle-objc-list](https://github.com/mulle-objc/mulle-objc-list)             | 📒 Lists mulle-objc runtime information contained in executables.
+| [mulle-objc-tools](https://github.com/mulle-objc/mulle-objc-tools)             | 📒 Lists mulle-objc runtime information contained in executables.
 
 Download the latest [tar](https://github.com/MulleWeb/MulleScion/archive/refs/tags/latest.tar.gz) or [zip](https://github.com/MulleWeb/MulleScion/archive/refs/tags/latest.zip) archive and unpack it.
 
