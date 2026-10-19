@@ -1,6 +1,13 @@
 ### 1862.0.3
 
 
+
+
+
+
+
+
+
 * Document that the caching category stays declared even when caching is
   disabled, with only its methods conditionally compiled out, so the reflected
   class/category dependency remains satisfiable on every platform
