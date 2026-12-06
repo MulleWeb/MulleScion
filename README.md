@@ -77,7 +77,7 @@ HTML editors:
 ``` html
 <html>
   <!-- rendered by mulle-scion on
-        2026-10-19T15:38:31Z -->
+        2026-12-03T10:10:55Z -->
   <body>
     <for item in [NSTimeZone knownTimeZoneNames]>
       <if item#.isFirst>
@@ -131,7 +131,7 @@ collection of test cases with comments...
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add MulleScion to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add MulleScion to your project:
 
 ``` sh
 mulle-sde add github:MulleWeb/MulleScion
@@ -141,7 +141,7 @@ mulle-sde add github:MulleWeb/MulleScion
 
 ### Install with mulle-sde
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install MulleScion and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install MulleScion and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
