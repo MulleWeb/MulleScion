@@ -71,7 +71,7 @@ Foundation and HTTP/InetOS foundation libraries.
 
 ### 3.1. `MulleScion.h` (umbrella + convenience facade)
 
-- `#define MULLE_SCION_VERSION   ((1862UL << 20) | (0 << 8) | 2)` — version as
+- `#define MULLE_SCION_VERSION   ((1862UL << 20) | (0 << 8) | 4)` — version as
   `(major << 20) | (minor << 8) | patch`.
 - `@protocol MulleScionStringOrURL` — empty marker protocol; `NSString` and
   `NSURL` both conform. Used as the declared `location`/`fileName` parameter

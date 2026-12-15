@@ -8,6 +8,7 @@
       name="MulleScion";
       user="MulleWeb";
       repo="MulleScion";
+      version="1862.0.4";
       homepage="https://github.com/MulleWeb/MulleScion";
       license="BSD-3-Clause";
    };
