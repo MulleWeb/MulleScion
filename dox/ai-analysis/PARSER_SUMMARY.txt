@@ -3,7 +3,7 @@
 ╚════════════════════════════════════════════════════════════════════════════╝
 
 PROJECT: MulleScion Template Engine
-LOCATION: /home/src/srcO/MulleWeb/MulleScion/
+LOCATION: ~/MulleWeb/MulleScion/
 LANGUAGE: Objective-C with embedded C parser
 TYPE: Library
 PARSER SIZE: ~3,710 lines (MulleScionParser+Parsing.m)

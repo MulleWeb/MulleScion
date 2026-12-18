@@ -7,7 +7,7 @@ I have thoroughly analyzed the **MulleScion template engine** parser, a sophisti
 ## Quick Facts
 
 - **Project**: MulleScion Template Engine
-- **Location**: `/home/src/srcO/MulleWeb/MulleScion/`
+- **Location**: `~/MulleWeb/MulleScion/`
 - **Parser Size**: ~3,710 lines of C code
 - **Language**: Objective-C (with embedded C parser)
 - **Type**: Template Engine Library
@@ -291,7 +291,7 @@ RESULT:
 
 ## Additional Resources
 
-- **Source Code**: `/home/src/srcO/MulleWeb/MulleScion/src/`
+- **Source Code**: `~/MulleWeb/MulleScion/src/`
 - **Main Parser**: `MulleScionParser+Parsing.m` (3,710 lines)
 - **AST Definitions**: `MulleScionObjectModel.h`
 - **AST Implementation**: `MulleScionObjectModel.m`

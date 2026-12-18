@@ -1,7 +1,7 @@
 # MulleScion C Parser - Comprehensive Analysis
 
 ## Overview
-MulleScion is a **Twig-like template engine** written in **Objective-C** with a **C-based parser** core. The project is located at `/home/src/srcO/MulleWeb/MulleScion/`.
+MulleScion is a **Twig-like template engine** written in **Objective-C** with a **C-based parser** core. The project is located at `~/MulleWeb/MulleScion/`.
 
 ### Project Type
 - **Language**: Objective-C (with embedded C parser)
